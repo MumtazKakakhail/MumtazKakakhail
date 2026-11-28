@@ -103,7 +103,7 @@ const engineer = {
     <img height="160em" src="https://streak-stats.demolab.com?user=mumtazkakakhail&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideNums=94A3B8&currStreakNum=F8FAFC&dates=64748B" alt="GitHub Streak" />
     <br /><br />
     <img width="92%" src="https://github-profile-trophy.vercel.app/?username=mumtazkakakhail&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="GitHub Trophies" />
-  </div>
+  </div> 
 </details>
 
 ---
