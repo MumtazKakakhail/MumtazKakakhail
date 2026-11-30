@@ -105,7 +105,6 @@ const engineer = {
     <img width="92%" src="https://github-profile-trophy.vercel.app/?username=mumtazkakakhail&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="GitHub Trophies" />
   </div> 
 </details>
-
 ---
 
 <div align="center">
