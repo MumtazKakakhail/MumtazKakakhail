@@ -33,7 +33,6 @@
     </a>&nbsp;
     <img src="https://komarev.com/ghpvc/?username=mumtazkakakhail&label=VIEWS&color=1E293B&style=flat-square" alt="Profile Views" />
   </p>
-
   <br />
 
 </div>
